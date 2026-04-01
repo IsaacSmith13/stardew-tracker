@@ -6,6 +6,6 @@
     },
     "displayName": "Stardew Tracker",
     "dependencies": {
-        "cordova-android": "7.1.4"
+        "cordova-android": "15.0.0"
     }
 }
